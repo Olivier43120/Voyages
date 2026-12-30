@@ -1,7 +1,9 @@
 {
  "title": "Polynésie",
  "author": "Olivier SOLEILLANT",
- "subtitle": "",
- "cover": null,
+ "subtitle": "Été 2025",
+ "cover": {
+  "src": "cover.jpeg?v=bb0d2e5d"
+ },
  "steps": []
 }
